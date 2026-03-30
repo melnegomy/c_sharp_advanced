@@ -1,0 +1,14 @@
+D:\programming\Route\C# Advanced\c_sharp_advanced\c_sharp_advanced\obj\Debug\net10.0\Task_1_List.GeneratedMSBuildEditorConfig.editorconfig
+D:\programming\Route\C# Advanced\c_sharp_advanced\c_sharp_advanced\obj\Debug\net10.0\Task_1_List.AssemblyInfoInputs.cache
+D:\programming\Route\C# Advanced\c_sharp_advanced\c_sharp_advanced\obj\Debug\net10.0\Task_1_List.AssemblyInfo.cs
+D:\programming\Route\C# Advanced\c_sharp_advanced\c_sharp_advanced\obj\Debug\net10.0\Task_1_List.csproj.CoreCompileInputs.cache
+D:\programming\Route\C# Advanced\c_sharp_advanced\c_sharp_advanced\bin\Debug\net10.0\Task_1_List.exe
+D:\programming\Route\C# Advanced\c_sharp_advanced\c_sharp_advanced\bin\Debug\net10.0\Task_1_List.deps.json
+D:\programming\Route\C# Advanced\c_sharp_advanced\c_sharp_advanced\bin\Debug\net10.0\Task_1_List.runtimeconfig.json
+D:\programming\Route\C# Advanced\c_sharp_advanced\c_sharp_advanced\bin\Debug\net10.0\Task_1_List.dll
+D:\programming\Route\C# Advanced\c_sharp_advanced\c_sharp_advanced\bin\Debug\net10.0\Task_1_List.pdb
+D:\programming\Route\C# Advanced\c_sharp_advanced\c_sharp_advanced\obj\Debug\net10.0\Task_1_List.dll
+D:\programming\Route\C# Advanced\c_sharp_advanced\c_sharp_advanced\obj\Debug\net10.0\refint\Task_1_List.dll
+D:\programming\Route\C# Advanced\c_sharp_advanced\c_sharp_advanced\obj\Debug\net10.0\Task_1_List.pdb
+D:\programming\Route\C# Advanced\c_sharp_advanced\c_sharp_advanced\obj\Debug\net10.0\Task_1_List.genruntimeconfig.cache
+D:\programming\Route\C# Advanced\c_sharp_advanced\c_sharp_advanced\obj\Debug\net10.0\ref\Task_1_List.dll
