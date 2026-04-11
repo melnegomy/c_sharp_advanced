@@ -1,0 +1,14 @@
+D:\programming\Route\C# Advanced\c_sharp_advanced\Task-3\bin\Debug\net10.0\Task-3.exe
+D:\programming\Route\C# Advanced\c_sharp_advanced\Task-3\bin\Debug\net10.0\Task-3.deps.json
+D:\programming\Route\C# Advanced\c_sharp_advanced\Task-3\bin\Debug\net10.0\Task-3.runtimeconfig.json
+D:\programming\Route\C# Advanced\c_sharp_advanced\Task-3\bin\Debug\net10.0\Task-3.dll
+D:\programming\Route\C# Advanced\c_sharp_advanced\Task-3\bin\Debug\net10.0\Task-3.pdb
+D:\programming\Route\C# Advanced\c_sharp_advanced\Task-3\obj\Debug\net10.0\Task-3.GeneratedMSBuildEditorConfig.editorconfig
+D:\programming\Route\C# Advanced\c_sharp_advanced\Task-3\obj\Debug\net10.0\Task-3.AssemblyInfoInputs.cache
+D:\programming\Route\C# Advanced\c_sharp_advanced\Task-3\obj\Debug\net10.0\Task-3.AssemblyInfo.cs
+D:\programming\Route\C# Advanced\c_sharp_advanced\Task-3\obj\Debug\net10.0\Task-3.csproj.CoreCompileInputs.cache
+D:\programming\Route\C# Advanced\c_sharp_advanced\Task-3\obj\Debug\net10.0\Task-3.dll
+D:\programming\Route\C# Advanced\c_sharp_advanced\Task-3\obj\Debug\net10.0\refint\Task-3.dll
+D:\programming\Route\C# Advanced\c_sharp_advanced\Task-3\obj\Debug\net10.0\Task-3.pdb
+D:\programming\Route\C# Advanced\c_sharp_advanced\Task-3\obj\Debug\net10.0\Task-3.genruntimeconfig.cache
+D:\programming\Route\C# Advanced\c_sharp_advanced\Task-3\obj\Debug\net10.0\ref\Task-3.dll
